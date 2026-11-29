@@ -3,18 +3,18 @@
   "initial_capital": 330.0,
   "total_deposited": 330.0,
   "last_deposit_month": "2026-11",
-  "last_market_date": "2026-11-25",
-  "updated_at": "2026-11-28T10:00:47+09:00",
+  "last_market_date": "2026-11-27",
+  "updated_at": "2026-11-29T09:55:54+09:00",
   "holdings": {
     "NVDA": {
       "ticker": "NVDA",
       "sector": "Technology",
       "shares": 1,
       "avg_cost": 162.85,
-      "current_price": 149.3,
-      "market_value": 149.3,
-      "unrealized_pnl": -13.55,
-      "unrealized_pnl_pct": -8.32
+      "current_price": 150.49,
+      "market_value": 150.49,
+      "unrealized_pnl": -12.36,
+      "unrealized_pnl_pct": -7.59
     }
   },
   "deposit_history": [
@@ -156,6 +156,18 @@
       "total_deposited": 330.0,
       "total_return": -13.55,
       "total_return_pct": -4.11,
+      "action": "HOLD",
+      "ticker": "NONE"
+    },
+    {
+      "date": "2026-11-29",
+      "market_date": "2026-11-27",
+      "cash": 167.15,
+      "holdings_value": 150.49,
+      "total_equity": 317.64,
+      "total_deposited": 330.0,
+      "total_return": -12.36,
+      "total_return_pct": -3.75,
       "action": "HOLD",
       "ticker": "NONE"
     }
