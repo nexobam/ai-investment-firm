@@ -4,7 +4,7 @@
   "total_deposited": 430.0,
   "last_deposit_month": "2026-12",
   "last_market_date": "2026-11-30",
-  "updated_at": "2026-12-01T10:27:54+09:00",
+  "updated_at": "2026-12-02T10:49:19+09:00",
   "holdings": {
     "NVDA": {
       "ticker": "NVDA",
@@ -180,6 +180,18 @@
     },
     {
       "date": "2026-12-01",
+      "market_date": "2026-11-30",
+      "cash": 267.15,
+      "holdings_value": 152.55,
+      "total_equity": 419.7,
+      "total_deposited": 430.0,
+      "total_return": -10.3,
+      "total_return_pct": -2.4,
+      "action": "HOLD",
+      "ticker": "NONE"
+    },
+    {
+      "date": "2026-12-02",
       "market_date": "2026-11-30",
       "cash": 267.15,
       "holdings_value": 152.55,

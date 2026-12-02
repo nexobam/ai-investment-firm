@@ -404,7 +404,7 @@
             </div>
             <div class="text-left sm:text-right text-xs text-slate-400 font-mono">
                 <div>分析した米国市場の日付: <span class="text-slate-200 font-semibold">2026-11-30</span></div>
-                <div>画面の最終更新日時: <span class="text-slate-200">2026-12-01T10:27:54+09:00</span></div>
+                <div>画面の最終更新日時: <span class="text-slate-200">2026-12-02T10:49:19+09:00</span></div>
             </div>
         </div>
     </header>
@@ -447,13 +447,13 @@
                     </span>
                     <div>
                         <h2 class="text-lg sm:text-xl font-bold text-white">本日のAI経営会議 おすすめ方針・結論</h2>
-                        <p class="text-xs text-slate-400">【社長の決定待ち】AI提案: BAC 2株 @ $48.64（合計 $97.28）の買付方針を提案</p>
+                        <p class="text-xs text-slate-400">【社長の決定待ち】AI提案: O 2株 @ $59.62（合計 $119.24）の買付方針を提案</p>
                     </div>
                 </div>
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 bg-slate-950/70 p-3 rounded-xl border border-slate-800 text-center">
                     <div>
                         <div class="text-[11px] text-slate-400">おすすめ銘柄</div>
-                        <div class="text-sm sm:text-base font-extrabold text-white">BAC（バンク・オブ・アメリカ）</div>
+                        <div class="text-sm sm:text-base font-extrabold text-white">O（リアルティ・インカム（毎月配当REIT））</div>
                     </div>
                     <div>
                         <div class="text-[11px] text-slate-400">株数（1株単位）</div>
@@ -461,11 +461,11 @@
                     </div>
                     <div>
                         <div class="text-[11px] text-slate-400">1株あたりの株価</div>
-                        <div class="text-base font-extrabold text-white font-mono">$48.64</div>
+                        <div class="text-base font-extrabold text-white font-mono">$59.62</div>
                     </div>
                     <div>
                         <div class="text-[11px] text-slate-400">必要な合計金額</div>
-                        <div class="text-base font-extrabold text-emerald-400 font-mono">$97.28</div>
+                        <div class="text-base font-extrabold text-emerald-400 font-mono">$119.24</div>
                     </div>
                 </div>
             </div>
@@ -474,9 +474,9 @@
             <div class="mt-4 bg-indigo-950/40 border border-indigo-500/30 rounded-xl p-4">
                 <div class="flex items-center gap-2 text-indigo-300 font-bold text-sm mb-1">
                     <span>📱 SBI証券（米国株アプリ/Web）での具体的な注文手順ガイド</span>
-                    <span class="text-xs font-normal text-indigo-400">（業種: 銀行・金融）</span>
+                    <span class="text-xs font-normal text-indigo-400">（業種: 不動産・REIT）</span>
                 </div>
-                <p class="text-sm text-slate-200 leading-relaxed whitespace-pre-line">【SBI証券注文手順】1. 米国株アプリ/Webにて銘柄「BAC」を検索 2. 取引区分「買付」を選択 3. 数量「2株」を指定 4. 価格「成行」または指値（$48.64前後）を指定 5. 預り区分「特定」または「NISA」を選択して発注。</p>
+                <p class="text-sm text-slate-200 leading-relaxed whitespace-pre-line">1. SBI証券の米国株アプリ/Webにログイン 2. 銘柄検索で「O」（リアルティ・インカム）を選択 3. 「買付」ボタンを押下 4. 株数に「2」を入力 5. 価格条件「成行」（または現在値$59.62前後の指値）を選択 6. 預り区分「特定預り」（またはNISA預り）を選択し注文実行</p>
             </div>
 
             
@@ -490,16 +490,16 @@
                 <div class="flex flex-wrap items-center gap-2.5 shrink-0">
                     <div class="flex items-center gap-1.5 bg-slate-900 border border-slate-700 rounded-xl px-2.5 py-1.5">
                         <span class="text-[11px] text-slate-400">株数:</span>
-                        <button type="button" onclick="adjustMainProposalShares(-1, 48.64)" class="w-6 h-6 rounded bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs">−</button>
+                        <button type="button" onclick="adjustMainProposalShares(-1, 59.62)" class="w-6 h-6 rounded bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs">−</button>
                         <input type="number" id="mainProposalSharesInput" value="2" min="1" step="1"
-                            onchange="adjustMainProposalShares(0, 48.64)"
+                            onchange="adjustMainProposalShares(0, 59.62)"
                             class="w-12 text-center bg-transparent text-white font-mono font-extrabold text-sm focus:outline-none">
-                        <button type="button" onclick="adjustMainProposalShares(1, 48.64)" class="w-6 h-6 rounded bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs">＋</button>
+                        <button type="button" onclick="adjustMainProposalShares(1, 59.62)" class="w-6 h-6 rounded bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs">＋</button>
                         <span class="text-xs text-slate-300">株</span>
                     </div>
-                    <button type="button" onclick="approveMainProposalWithCustomShares('BUY', 'BAC', 48.64)"
+                    <button type="button" onclick="approveMainProposalWithCustomShares('BUY', 'O', 59.62)"
                         class="bg-emerald-600 hover:bg-emerald-500 shadow-emerald-900/50 text-white font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-lg transition flex items-center justify-center gap-2">
-                        <span id="mainProposalApproveBtnText">✅ このAI提案を決定（BAC 2株 = $97.28）</span>
+                        <span id="mainProposalApproveBtnText">✅ このAI提案を決定（O 2株 = $119.24）</span>
                     </button>
                 </div>
             </div>
@@ -511,7 +511,7 @@
                         <span>🧺 複数銘柄・複数株をまとめて決定したい場合（チェックを入れて一括反映）</span>
                     </div>
                     <div id="multiProposalTotalBadge" class="text-xs font-mono text-emerald-300 font-bold">
-                        選択中: 1銘柄（合計 $97.28 / 残り現金目安 $169.87）
+                        選択中: 1銘柄（合計 $119.24 / 残り現金目安 $147.91）
                     </div>
                 </div>
                 <div class="space-y-2 mb-3">
@@ -519,80 +519,80 @@
             <div class="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 transition">
                 <label class="flex items-center gap-2.5 cursor-pointer select-none min-w-0 flex-1">
                     <input type="checkbox" class="multi-prop-check w-4 h-4 rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0"
-                        data-idx="0" data-action="BUY" data-ticker="BAC" data-price="48.64" onchange="updateMultiProposalSummary()" checked>
+                        data-idx="0" data-action="BUY" data-ticker="O" data-price="59.62" onchange="updateMultiProposalSummary()" checked>
                     <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">買い</span>
-                    <span class="font-bold text-xs sm:text-sm text-white truncate">BAC（バンク・オブ・アメリカ）</span>
+                    <span class="font-bold text-xs sm:text-sm text-white truncate">O（リアルティ・インカム（毎月配当REIT））</span>
                     <span class="text-[11px] text-slate-400 hidden sm:inline">（👑 AI第1提案（メイン推奨））</span>
                 </label>
                 <div class="flex items-center gap-2 shrink-0">
-                    <span class="text-xs font-mono text-slate-300">$48.64/株</span>
+                    <span class="text-xs font-mono text-slate-300">$59.62/株</span>
                     <div class="flex items-center bg-slate-950 border border-slate-700 rounded-lg overflow-hidden">
                         <button type="button" onclick="stepMultiShare(0, -1)" class="px-2 py-1 text-xs font-bold text-slate-300 hover:bg-slate-800">−</button>
                         <input type="number" id="multiPropShares_0" value="2" min="1" step="1" onchange="updateMultiProposalSummary()"
                             class="w-11 text-center bg-transparent text-white text-xs font-mono font-bold focus:outline-none">
                         <button type="button" onclick="stepMultiShare(0, 1)" class="px-2 py-1 text-xs font-bold text-slate-300 hover:bg-slate-800">＋</button>
                     </div>
-                    <span id="multiPropSub_0" class="text-xs font-mono font-bold text-emerald-400 w-16 text-right">$97.28</span>
+                    <span id="multiPropSub_0" class="text-xs font-mono font-bold text-emerald-400 w-16 text-right">$119.24</span>
                 </div>
             </div>
             
             <div class="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 transition">
                 <label class="flex items-center gap-2.5 cursor-pointer select-none min-w-0 flex-1">
                     <input type="checkbox" class="multi-prop-check w-4 h-4 rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0"
-                        data-idx="1" data-action="BUY" data-ticker="F" data-price="12.31" onchange="updateMultiProposalSummary()" >
+                        data-idx="1" data-action="BUY" data-ticker="BAC" data-price="48.64" onchange="updateMultiProposalSummary()" >
+                    <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">買い</span>
+                    <span class="font-bold text-xs sm:text-sm text-white truncate">BAC（バンク・オブ・アメリカ）</span>
+                    <span class="text-[11px] text-slate-400 hidden sm:inline">（金融セクターへの分散投資。RSI 36.90と調整が進んでおり自立反発が期待できる水準。）</span>
+                </label>
+                <div class="flex items-center gap-2 shrink-0">
+                    <span class="text-xs font-mono text-slate-300">$48.64/株</span>
+                    <div class="flex items-center bg-slate-950 border border-slate-700 rounded-lg overflow-hidden">
+                        <button type="button" onclick="stepMultiShare(1, -1)" class="px-2 py-1 text-xs font-bold text-slate-300 hover:bg-slate-800">−</button>
+                        <input type="number" id="multiPropShares_1" value="2" min="1" step="1" onchange="updateMultiProposalSummary()"
+                            class="w-11 text-center bg-transparent text-white text-xs font-mono font-bold focus:outline-none">
+                        <button type="button" onclick="stepMultiShare(1, 1)" class="px-2 py-1 text-xs font-bold text-slate-300 hover:bg-slate-800">＋</button>
+                    </div>
+                    <span id="multiPropSub_1" class="text-xs font-mono font-bold text-emerald-400 w-16 text-right">$97.28</span>
+                </div>
+            </div>
+            
+            <div class="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 transition">
+                <label class="flex items-center gap-2.5 cursor-pointer select-none min-w-0 flex-1">
+                    <input type="checkbox" class="multi-prop-check w-4 h-4 rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0"
+                        data-idx="2" data-action="BUY" data-ticker="F" data-price="12.31" onchange="updateMultiProposalSummary()" >
                     <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">買い</span>
                     <span class="font-bold text-xs sm:text-sm text-white truncate">F（フォード・モーター）</span>
-                    <span class="text-[11px] text-slate-400 hidden sm:inline">（消費財セクターへの分散。低株価（$12.31）で10株約$123.10と扱いやすく高配当魅力。）</span>
+                    <span class="text-[11px] text-slate-400 hidden sm:inline">（一般消費財セクター。テクニカルスコア90.0の高評価で、低単価のため10株取得しても35%ルール枠内。）</span>
                 </label>
                 <div class="flex items-center gap-2 shrink-0">
                     <span class="text-xs font-mono text-slate-300">$12.31/株</span>
                     <div class="flex items-center bg-slate-950 border border-slate-700 rounded-lg overflow-hidden">
-                        <button type="button" onclick="stepMultiShare(1, -1)" class="px-2 py-1 text-xs font-bold text-slate-300 hover:bg-slate-800">−</button>
-                        <input type="number" id="multiPropShares_1" value="10" min="1" step="1" onchange="updateMultiProposalSummary()"
-                            class="w-11 text-center bg-transparent text-white text-xs font-mono font-bold focus:outline-none">
-                        <button type="button" onclick="stepMultiShare(1, 1)" class="px-2 py-1 text-xs font-bold text-slate-300 hover:bg-slate-800">＋</button>
-                    </div>
-                    <span id="multiPropSub_1" class="text-xs font-mono font-bold text-emerald-400 w-16 text-right">$123.10</span>
-                </div>
-            </div>
-            
-            <div class="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 transition">
-                <label class="flex items-center gap-2.5 cursor-pointer select-none min-w-0 flex-1">
-                    <input type="checkbox" class="multi-prop-check w-4 h-4 rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0"
-                        data-idx="2" data-action="BUY" data-ticker="NEE" data-price="85.00" onchange="updateMultiProposalSummary()" >
-                    <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">買い</span>
-                    <span class="font-bold text-xs sm:text-sm text-white truncate">NEE（ネクステラ・エナジー）</span>
-                    <span class="text-[11px] text-slate-400 hidden sm:inline">（公共事業セクターへの分散。安定成長の再エネ・インフラ銘柄を$85.00で1株取得。）</span>
-                </label>
-                <div class="flex items-center gap-2 shrink-0">
-                    <span class="text-xs font-mono text-slate-300">$85.00/株</span>
-                    <div class="flex items-center bg-slate-950 border border-slate-700 rounded-lg overflow-hidden">
                         <button type="button" onclick="stepMultiShare(2, -1)" class="px-2 py-1 text-xs font-bold text-slate-300 hover:bg-slate-800">−</button>
-                        <input type="number" id="multiPropShares_2" value="1" min="1" step="1" onchange="updateMultiProposalSummary()"
+                        <input type="number" id="multiPropShares_2" value="10" min="1" step="1" onchange="updateMultiProposalSummary()"
                             class="w-11 text-center bg-transparent text-white text-xs font-mono font-bold focus:outline-none">
                         <button type="button" onclick="stepMultiShare(2, 1)" class="px-2 py-1 text-xs font-bold text-slate-300 hover:bg-slate-800">＋</button>
                     </div>
-                    <span id="multiPropSub_2" class="text-xs font-mono font-bold text-emerald-400 w-16 text-right">$85.00</span>
+                    <span id="multiPropSub_2" class="text-xs font-mono font-bold text-emerald-400 w-16 text-right">$123.10</span>
                 </div>
             </div>
             
             <div class="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 transition">
                 <label class="flex items-center gap-2.5 cursor-pointer select-none min-w-0 flex-1">
                     <input type="checkbox" class="multi-prop-check w-4 h-4 rounded bg-slate-950 border-slate-600 text-emerald-500 focus:ring-0"
-                        data-idx="3" data-action="BUY" data-ticker="NEM" data-price="105.56" onchange="updateMultiProposalSummary()" >
+                        data-idx="3" data-action="BUY" data-ticker="WFC" data-price="81.39" onchange="updateMultiProposalSummary()" >
                     <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">買い</span>
-                    <span class="font-bold text-xs sm:text-sm text-white truncate">NEM（ニューモント（金鉱株））</span>
-                    <span class="text-[11px] text-slate-400 hidden sm:inline">（素材セクターへの分散。RSI 30.38と極度の売られすぎ水準にある金鉱山株の自律反発狙い。）</span>
+                    <span class="font-bold text-xs sm:text-sm text-white truncate">WFC（ウェルズ・ファーゴ）</span>
+                    <span class="text-[11px] text-slate-400 hidden sm:inline">（📊 スクリーニング上位（RSI 34.4））</span>
                 </label>
                 <div class="flex items-center gap-2 shrink-0">
-                    <span class="text-xs font-mono text-slate-300">$105.56/株</span>
+                    <span class="text-xs font-mono text-slate-300">$81.39/株</span>
                     <div class="flex items-center bg-slate-950 border border-slate-700 rounded-lg overflow-hidden">
                         <button type="button" onclick="stepMultiShare(3, -1)" class="px-2 py-1 text-xs font-bold text-slate-300 hover:bg-slate-800">−</button>
                         <input type="number" id="multiPropShares_3" value="1" min="1" step="1" onchange="updateMultiProposalSummary()"
                             class="w-11 text-center bg-transparent text-white text-xs font-mono font-bold focus:outline-none">
                         <button type="button" onclick="stepMultiShare(3, 1)" class="px-2 py-1 text-xs font-bold text-slate-300 hover:bg-slate-800">＋</button>
                     </div>
-                    <span id="multiPropSub_3" class="text-xs font-mono font-bold text-emerald-400 w-16 text-right">$105.56</span>
+                    <span id="multiPropSub_3" class="text-xs font-mono font-bold text-emerald-400 w-16 text-right">$81.39</span>
                 </div>
             </div>
             
@@ -726,14 +726,14 @@
                             <div id="quickBuyChipsBox">
                                 <div class="text-[11px] text-slate-400 mb-1">② どの銘柄ですか？（ボタンを押すだけで自動入力されます）</div>
                                 <div class="flex flex-wrap gap-1.5">
-                                    <button type="button" onclick="selectQuickTicker('BAC', 48.64, 1)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-800 hover:bg-emerald-900/60 text-slate-200 hover:text-emerald-200 border border-slate-700 hover:border-emerald-500/50 transition">BAC（バンク・オブ・アメリカ） <span class="text-emerald-400 font-mono">$48.64</span></button>
+                                    <button type="button" onclick="selectQuickTicker('O', 59.62, 1)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-800 hover:bg-emerald-900/60 text-slate-200 hover:text-emerald-200 border border-slate-700 hover:border-emerald-500/50 transition">O（リアルティ・インカム（毎月配当REIT）） <span class="text-emerald-400 font-mono">$59.62</span></button>
+<button type="button" onclick="selectQuickTicker('BAC', 48.64, 1)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-800 hover:bg-emerald-900/60 text-slate-200 hover:text-emerald-200 border border-slate-700 hover:border-emerald-500/50 transition">BAC（バンク・オブ・アメリカ） <span class="text-emerald-400 font-mono">$48.64</span></button>
 <button type="button" onclick="selectQuickTicker('F', 12.31, 1)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-800 hover:bg-emerald-900/60 text-slate-200 hover:text-emerald-200 border border-slate-700 hover:border-emerald-500/50 transition">F（フォード・モーター） <span class="text-emerald-400 font-mono">$12.31</span></button>
+<button type="button" onclick="selectQuickTicker('WFC', 81.39, 1)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-800 hover:bg-emerald-900/60 text-slate-200 hover:text-emerald-200 border border-slate-700 hover:border-emerald-500/50 transition">WFC（ウェルズ・ファーゴ） <span class="text-emerald-400 font-mono">$81.39</span></button>
 <button type="button" onclick="selectQuickTicker('NEE', 85.00, 1)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-800 hover:bg-emerald-900/60 text-slate-200 hover:text-emerald-200 border border-slate-700 hover:border-emerald-500/50 transition">NEE（ネクステラ・エナジー） <span class="text-emerald-400 font-mono">$85.00</span></button>
-<button type="button" onclick="selectQuickTicker('NEM', 105.56, 1)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-800 hover:bg-emerald-900/60 text-slate-200 hover:text-emerald-200 border border-slate-700 hover:border-emerald-500/50 transition">NEM（ニューモント（金鉱株）） <span class="text-emerald-400 font-mono">$105.56</span></button>
-<button type="button" onclick="selectQuickTicker('KO', 95.94, 1)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-800 hover:bg-emerald-900/60 text-slate-200 hover:text-emerald-200 border border-slate-700 hover:border-emerald-500/50 transition">KO（コカ・コーラ） <span class="text-emerald-400 font-mono">$95.94</span></button>
-<button type="button" onclick="selectQuickTicker('O', 59.62, 1)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-800 hover:bg-emerald-900/60 text-slate-200 hover:text-emerald-200 border border-slate-700 hover:border-emerald-500/50 transition">O（リアルティ・インカム（毎月配当REIT）） <span class="text-emerald-400 font-mono">$59.62</span></button>
 <button type="button" onclick="selectQuickTicker('SCHD', 35.44, 1)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-800 hover:bg-emerald-900/60 text-slate-200 hover:text-emerald-200 border border-slate-700 hover:border-emerald-500/50 transition">SCHD（米国高配当株ETF） <span class="text-emerald-400 font-mono">$35.44</span></button>
 <button type="button" onclick="selectQuickTicker('SPYM', 86.15, 1)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-800 hover:bg-emerald-900/60 text-slate-200 hover:text-emerald-200 border border-slate-700 hover:border-emerald-500/50 transition">SPYM（S&amp;P500連動 米国株ETF） <span class="text-emerald-400 font-mono">$86.15</span></button>
+<button type="button" onclick="selectQuickTicker('KO', 95.94, 1)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-800 hover:bg-emerald-900/60 text-slate-200 hover:text-emerald-200 border border-slate-700 hover:border-emerald-500/50 transition">KO（コカ・コーラ） <span class="text-emerald-400 font-mono">$95.94</span></button>
                                 </div>
                             </div>
                             <!-- 売るときの保有株ワンクリックボタン -->
@@ -759,11 +759,11 @@
 <option value="BAC">BAC：バンク・オブ・アメリカ（目安 $48.64）</option>
 <option value="WFC">WFC：ウェルズ・ファーゴ（目安 $81.39）</option>
 <option value="C">C：シティグループ（目安 $117.12）</option>
-<option value="SOFI">SOFI：ソーファイ・テクノロジーズ（目安 $13.37）</option>
+<option value="SOFI">SOFI：ソーファイ・テクノロジーズ（目安 $13.48）</option>
 <option value="JNJ">JNJ：ジョンソン・エンド・ジョンソン（目安 $270.96）</option>
 <option value="PFE">PFE：ファイザー（目安 $28.59）</option>
 <option value="MRK">MRK：メルク（目安 $142.16）</option>
-<option value="ABBV">ABBV：アッヴィ（目安 $291.88）</option>
+<option value="ABBV">ABBV：アッヴィ（目安 $291.10）</option>
 <option value="BMY">BMY：ブリストル・マイヤーズ（目安 $62.15）</option>
 <option value="AMZN">AMZN：アマゾン（目安 $258.74）</option>
 <option value="TSLA">TSLA：テスラ（目安 $413.73）</option>
@@ -773,7 +773,7 @@
 <option value="KO">KO：コカ・コーラ（目安 $95.94）</option>
 <option value="PEP">PEP：ペプシコ（目安 $142.19）</option>
 <option value="WMT">WMT：ウォルマート（目安 $130.03）</option>
-<option value="KHC">KHC：クラフト・ハインツ（目安 $26.49）</option>
+<option value="KHC">KHC：クラフト・ハインツ（目安 $25.35）</option>
 <option value="XOM">XOM：エクソンモービル（目安 $161.50）</option>
 <option value="CVX">CVX：シェブロン（目安 $211.99）</option>
 <option value="OXY">OXY：オクシデンタル・ペトロリアム（目安 $55.13）</option>
@@ -784,19 +784,19 @@
 <option value="CSX">CSX：CSX（鉄道輸送）（目安 $51.26）</option>
 <option value="FCX">FCX：フリーポート・マクモラン（目安 $50.71）</option>
 <option value="NEM">NEM：ニューモント（金鉱株）（目安 $105.56）</option>
-<option value="DOW">DOW：ダウ・ケミカル（目安 $30.20）</option>
+<option value="DOW">DOW：ダウ・ケミカル（目安 $29.91）</option>
 <option value="NEE">NEE：ネクステラ・エナジー（目安 $85.00）</option>
 <option value="SO">SO：サザン（電力）（目安 $94.40）</option>
 <option value="AES">AES：AES（電力）（目安 $15.03）</option>
 <option value="PLD">PLD：プロロジス（物流不動産）（目安 $126.68）</option>
 <option value="O">O：リアルティ・インカム（毎月配当REIT）（目安 $59.62）</option>
-<option value="VICI">VICI：VICIプロパティーズ（REIT）（目安 $25.12）</option>
-<option value="META">META：メタ（旧フェイスブック）（目安 $628.96）</option>
+<option value="VICI">VICI：VICIプロパティーズ（REIT）（目安 $24.59）</option>
+<option value="META">META：メタ（旧フェイスブック）（目安 $633.47）</option>
 <option value="VZ">VZ：ベライゾン（通信）（目安 $47.25）</option>
 <option value="T">T：AT&amp;T（通信）（目安 $23.10）</option>
 <option value="SPYM">SPYM：S&amp;P500連動 米国株ETF（目安 $86.15）</option>
 <option value="SCHD">SCHD：米国高配当株ETF（目安 $35.44）</option>
-<option value="QQQM">QQQM：ナスダック100連動ETF（目安 $268.05）</option>
+<option value="QQQM">QQQM：ナスダック100連動ETF（目安 $270.85）</option>
 <option value="VXUS">VXUS：米国除く全世界株ETF（目安 $80.08）</option>
 <option value="VTI">VTI：全米株式まるごとETF（目安 $361.08）</option>
                                 </select>
@@ -1164,9 +1164,9 @@
                         </div>
                         <!-- 専門用語なしの1行まとめボックス -->
                         <div class="mb-2.5 px-3 py-2 rounded-xl border text-xs font-bold bg-emerald-950/50 border-emerald-500/40 text-emerald-200">
-                            💡 つまり一言でいうと：「ニュース面は好調！BAC（バンク・オブ・アメリカ）の将来性に期待できる明るい状況です✨」
+                            💡 つまり一言でいうと：「ニュース面は好調！O（リアルティ・インカム（毎月配当REIT））の将来性に期待できる明るい状況です✨」
                         </div>
-                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed whitespace-pre-line">バンカメ（BAC）は直近のニュースで割安なP/E水準やバークシャー保有銘柄としての堅調さが注目されています。AI一辺倒の市場環境において銀行株の相対的な割安感と安定した収益基盤が好材料として浮上しています。</p>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed whitespace-pre-line">候補銘柄O（リアルティ・インカム）に関する直近ニュースでは、不動産修繕コストの心配がない安定した月次配当株としての評価が高く、インカムゲイン狙いの安全資産として好感されています。現在保有中のNVDA（テクノロジーセクター）が変動リスクを抱える中、ポートフォリオの安定化とセクター分散に最適な銘柄です。</p>
                     </div>
                 </div>
 
@@ -1226,7 +1226,7 @@
                         <div class="mb-2.5 px-3 py-2 rounded-xl border text-xs font-bold bg-emerald-950/50 border-emerald-500/40 text-emerald-200">
                             💡 つまり一言でいうと：「チャートにお買い得サイン点灯！今から反発が狙える絶好調な買い場です📈」
                         </div>
-                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed whitespace-pre-line">BACのテクニカルスコアは93.0と候補中トップ。RSIは36.9と売られすぎ水準に近く、25日移動平均線からの乖離率も-2.22%と良好な押し目買い局面です。既存保有のNVDA（テクノロジーセクター、比率36.35%）に対し、金融セクターの組み入れによる高い分散効果が期待できます。</p>
+                        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed whitespace-pre-line">Oのテクニカル分析指標は、14日RSIが53.30と買われすぎ・売られすぎのどちらでもない健全な中立圏に位置しています。5日線乖離率+0.22%、25日線乖離率+2.40%と緩やかな上昇トレンドを形成しており、出来高比率も1.34倍と伴っています。2株購入時の投資額は$119.24となり、35%上限額（$146.89）および現金残高（$267.15）の範囲内に収まります。</p>
                     </div>
                 </div>
 
@@ -1286,9 +1286,9 @@
                         </div>
                         <!-- 専門用語なしの1行まとめボックス -->
                         <div class="mb-2.5 px-3 py-2 rounded-xl border text-xs font-bold bg-emerald-950/50 border-emerald-500/40 text-emerald-200">
-                            💡 つまり一言でいうと：「今は攻めるチャンス！自信を持って『BAC（バンク・オブ・アメリカ）』の購入を提案します👑」
+                            💡 つまり一言でいうと：「今は攻めるチャンス！自信を持って『O（リアルティ・インカム（毎月配当REIT））』の購入を提案します👑」
                         </div>
-                        <p class="text-xs sm:text-sm text-slate-200 leading-relaxed whitespace-pre-line">既存ポートフォリオがNVDA1銘柄に偏っているためセクター分散が急務です。BACを2株購入（約$97.28）することで、上限基準額（$146.89）および現金残高（$267.15）を十分にクリアしつつ、健全なポートフォリオ構築を図ることができます。</p>
+                        <p class="text-xs sm:text-sm text-slate-200 leading-relaxed whitespace-pre-line">NVDA一極集中状態（ポートフォリオ比率36.35%）からの分散を図るため、不動産セクターの上位候補であるOを2株（計$119.24）買い付けます。これにより、上限ルール35%を守りつつ現金残高を有効活用し、安定した毎月配当基盤とポートフォリオのボラティリティ抑制を両立させます。</p>
                     </div>
                 </div>
 
@@ -1346,7 +1346,7 @@
                         <div class="mb-2.5 px-3 py-2 rounded-xl border text-xs font-bold bg-emerald-950/50 border-emerald-500/40 text-emerald-200">
                             💡 つまり一言でいうと：「予算も安全ルールも100点クリア！安心して決定ボタンを押せます🛡️」
                         </div>
-                        <p class="text-xs sm:text-sm text-slate-200 leading-relaxed whitespace-pre-line">【資金・ルール検証OK（社長の最終決定待ち）】BAC 2株 @ $48.64（合計 $97.28）は現金残高（$267.15）およびリスク管理ルールをクリアしています。
+                        <p class="text-xs sm:text-sm text-slate-200 leading-relaxed whitespace-pre-line">【資金・ルール検証OK（社長の最終決定待ち）】O 2株 @ $59.62（合計 $119.24）は現金残高（$267.15）およびリスク管理ルールをクリアしています。
 AI会議では「方針の提案」までを行い、まだ口座の現金は動かしていません。実際に購入される場合は、上の「✅ このAI提案通りに決定する」ボタンを押してください。</p>
                     </div>
                 </div>
@@ -1500,9 +1500,9 @@ AI会議では「方針の提案」までを行い、まだ口座の現金は動
             }
         });
 
-        const historyDates = ["2026-11-14", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01"];
-        const historyEquity = [330.0, 323.29, 322.61, 318.11, 313.13, 292.68, 332.2, 332.2, 322.53, 316.45, 316.45, 317.64, 419.7];
-        const historyDeposited = [330.0, 330.0, 330.0, 330.0, 330.0, 330.0, 330.0, 330.0, 330.0, 330.0, 330.0, 330.0, 430.0];
+        const historyDates = ["2026-11-14", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-01", "2026-12-02"];
+        const historyEquity = [330.0, 323.29, 322.61, 318.11, 313.13, 292.68, 332.2, 332.2, 322.53, 316.45, 316.45, 317.64, 419.7, 419.7];
+        const historyDeposited = [330.0, 330.0, 330.0, 330.0, 330.0, 330.0, 330.0, 330.0, 330.0, 330.0, 330.0, 330.0, 430.0, 430.0];
 
         const ctxEquity = document.getElementById('equityChart').getContext('2d');
         new Chart(ctxEquity, {
@@ -1560,7 +1560,7 @@ AI会議では「方針の提案」までを行い、まだ口座の現金は動
             : 'http://127.0.0.1:8000';
         const statusBadge = document.getElementById('serverStatusBadge');
         const statusAlert = document.getElementById('ownerStatusAlert');
-        const KNOWN_PRICES = {"SPYM": 86.15, "SCHD": 35.44, "QQQM": 268.05, "VXUS": 80.08, "VTI": 361.08, "INTC": 59.2, "F": 12.31, "T": 23.1, "VZ": 47.25, "KHC": 26.49, "CSCO": 98.13, "BAC": 48.64, "PFE": 28.59, "KO": 95.94, "O": 59.62, "VICI": 25.12, "AES": 15.03, "CSX": 51.26, "OXY": 55.13, "SLB": 49.42, "SOFI": 13.37, "AAPL": 354.0, "MSFT": 487.2, "NVDA": 152.55, "GOOGL": 295.16, "JPM": 322.31, "WFC": 81.39, "C": 117.12, "JNJ": 270.96, "MRK": 142.16, "ABBV": 291.88, "BMY": 62.15, "AMZN": 258.74, "TSLA": 413.73, "NKE": 36.27, "PG": 172.96, "PEP": 142.19, "WMT": 130.03, "XOM": 161.5, "CVX": 211.99, "GE": 331.7, "CAT": 572.28, "BA": 171.02, "FCX": 50.71, "NEM": 105.56, "DOW": 30.2, "NEE": 85.0, "SO": 94.4, "PLD": 126.68, "META": 628.96};
+        const KNOWN_PRICES = {"SPYM": 86.15, "SCHD": 35.44, "QQQM": 270.85, "VXUS": 80.08, "VTI": 361.08, "INTC": 59.2, "F": 12.31, "T": 23.1, "VZ": 47.25, "KHC": 25.35, "CSCO": 98.13, "BAC": 48.64, "PFE": 28.59, "KO": 95.94, "O": 59.62, "VICI": 24.59, "AES": 15.03, "CSX": 51.26, "OXY": 55.13, "SLB": 49.42, "SOFI": 13.48, "AAPL": 354.0, "MSFT": 487.2, "NVDA": 152.55, "GOOGL": 295.16, "JPM": 322.31, "WFC": 81.39, "C": 117.12, "JNJ": 270.96, "MRK": 142.16, "ABBV": 291.1, "BMY": 62.15, "AMZN": 258.74, "TSLA": 413.73, "NKE": 36.27, "PG": 172.96, "PEP": 142.19, "WMT": 130.03, "XOM": 161.5, "CVX": 211.99, "GE": 331.7, "CAT": 572.28, "BA": 171.02, "FCX": 50.71, "NEM": 105.56, "DOW": 29.91, "NEE": 85.0, "SO": 94.4, "PLD": 126.68, "META": 633.47};
         const HELD_SHARES = {"NVDA": 1};
         const TICKER_JA_MAP = {"AAPL": "アップル", "MSFT": "マイクロソフト", "NVDA": "エヌビディア", "GOOGL": "グーグル（アルファベット）", "INTC": "インテル", "CSCO": "シスコシステムズ", "JPM": "JPモルガン・チェース", "BAC": "バンク・オブ・アメリカ", "WFC": "ウェルズ・ファーゴ", "C": "シティグループ", "SOFI": "ソーファイ・テクノロジーズ", "JNJ": "ジョンソン・エンド・ジョンソン", "PFE": "ファイザー", "MRK": "メルク", "ABBV": "アッヴィ", "BMY": "ブリストル・マイヤーズ", "AMZN": "アマゾン", "TSLA": "テスラ", "F": "フォード・モーター", "NKE": "ナイキ", "PG": "P&G（プロクター＆ギャンブル）", "KO": "コカ・コーラ", "PEP": "ペプシコ", "WMT": "ウォルマート", "KHC": "クラフト・ハインツ", "XOM": "エクソンモービル", "CVX": "シェブロン", "OXY": "オクシデンタル・ペトロリアム", "SLB": "シュルンベルジェ", "GE": "GEエアロスペース", "CAT": "キャタピラー", "BA": "ボーイング", "CSX": "CSX（鉄道輸送）", "FCX": "フリーポート・マクモラン", "NEM": "ニューモント（金鉱株）", "DOW": "ダウ・ケミカル", "NEE": "ネクステラ・エナジー", "SO": "サザン（電力）", "AES": "AES（電力）", "PLD": "プロロジス（物流不動産）", "O": "リアルティ・インカム（毎月配当REIT）", "VICI": "VICIプロパティーズ（REIT）", "META": "メタ（旧フェイスブック）", "VZ": "ベライゾン（通信）", "T": "AT&T（通信）", "SPYM": "S&P500連動 米国株ETF", "SCHD": "米国高配当株ETF", "QQQM": "ナスダック100連動ETF", "VXUS": "米国除く全世界株ETF", "VTI": "全米株式まるごとETF", "CASH": "現金（ドル）", "NONE": "対象なし（様子見）"};
         const CURRENT_CASH = 267.15;
@@ -1603,7 +1603,7 @@ AI会議では「方針の提案」までを行い、まだ口座の現金は動
             const total = (val * unitPrice).toFixed(2);
             const btnText = document.getElementById('mainProposalApproveBtnText');
             if (btnText) {
-                const tkr = 'BAC';
+                const tkr = 'O';
                 btnText.textContent = '✅ このAI提案を決定（' + tkr + ' ' + val + '株 = $' + total + '）';
             }
         }
